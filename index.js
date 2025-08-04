@@ -8,9 +8,9 @@ const dayArray = ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday","Friday
 function clockUpdate() {
     
     const time_now = new Date()
-    const hours = time_now.getHours().padStart(2, '0')
-    const minutes = time_now.getMinutes().padStart(2, '0')
-    const seconds = time_now.getSeconds().padStart(2, '0')
+    const hours = String(time_now.getHours()).padStart(2, '0')
+    const minutes = String(time_now.getMinutes()).padStart(2, '0')
+    const seconds = String(time_now.getSeconds()).padStart(2, '0')
     const days = dayArray[time_now.getDay()]
 
     let clockDOM = document.querySelector("#clock")
