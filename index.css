@@ -1,0 +1,17 @@
+body {
+    background-color: black;
+}
+
+.row {
+    height: 100vh;
+}
+
+.theme {
+    color: #bd7a30;
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-size: x-large;
+}
+
+.bold {
+    font-weight: bold
+}
